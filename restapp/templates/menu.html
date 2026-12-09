@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spice Garden - Menu</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+        body { background-color: #fff8f0; color: #333; }
+        header { background-color: #8b0000; color: #fff; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 26px; }
+        nav a { color: #ffdd99; text-decoration: none; margin-left: 22px; font-weight: bold; font-size: 16px; }
+        nav a:hover { color: #ffffff; text-decoration: underline; }
+        h2.page-title { text-align: center; margin: 28px 0 18px; color: #8b0000; font-size: 30px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 22px; max-width: 1150px; margin: 0 auto 40px; padding: 0 20px; }
+        .item { background: #fff; border-radius: 8px; box-shadow: 0 3px 8px rgba(0,0,0,0.1); overflow: hidden; text-align: center; }
+        .item img { width: 100%; height: 170px; object-fit: cover; }
+        .item h3 { margin: 12px 0 6px; font-size: 18px; color: #222; }
+        .price { color: #d97706; font-weight: bold; font-size: 16px; margin-bottom: 14px; }
+        footer { background-color: #2b1111; color: #ffdd99; text-align: center; padding: 15px; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SPICE GARDEN RESTAURANT</h1>
+        <nav>
+            <a href="/">Home</a>
+            <a href="/menu/">Menu</a>
+            <a href="/administration/">Administration</a>
+            <a href="/contact/">Contact Us</a>
+        </nav>
+    </header>
+
+    <h2 class="page-title">Our Special Menu (09 Signature Dishes)</h2>
+
+    <div class="menu-grid">
+        <div class="item"><img src="{% static 'food1.jpg' %}" alt="Food 1"><h3>1. Hyderabadi Dum Biryani</h3><p class="price">₹240</p></div>
+        <div class="item"><img src="{% static 'food2.jpg' %}" alt="Food 2"><h3>2.Sambar vada</h3><p class="price">₹50</p></div>
+        <div class="item"><img src="{% static 'food3.jpg' %}" alt="Food 3"><h3>3.Sandwitch</h3><p class="price">₹60</p></div>
+        <div class="item"><img src="{% static 'food4.jpg' %}" alt="Food 4"><h3>4.cookie Icecream</h3><p class="price">₹150</p></div>
+        <div class="item"><img src="{% static 'food5.jpg' %}" alt="Food 5"><h3>5.Veg Meals </h3><p class="price">₹100</p></div>
+        <div class="item"><img src="{% static 'food6.jpg' %}" alt="Food 6"><h3>6.Crispy Chicken 65</h3><p class="price">₹190</p></div>
+        <div class="item"><img src="{% static 'food7.jpg' %}" alt="Food 7"><h3>7.Ghee Roast Masala Dosa</h3><p class="price">₹60</p></div>
+        <div class="item"><img src="{% static 'food8.jpg' %}" alt="Food 8"><h3>8.Mini Sambar Idli</h3><p class="price">₹50</p></div>
+        <div class="item"><img src="{% static 'food9.jpg' %}" alt="Food 9"><h3>9. Garlic Butter Naan</h3><p class="price">₹90</p></div>
+        
+    </div>
+
+    <footer>
+        Designed & Developed by <b>PRIYADHARSHINI D</b> | &copy; 2026 Spice Garden Restaurant
+    </footer>
+
+</body>
+</html>
