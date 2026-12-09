@@ -67,13 +67,11 @@ urlpatterns = [
 ---
 
 ## Output
-~~~
-ex5/ex5/Screenshot 2026-12-09 114027.png
-ex5/ex5/Screenshot 2026-12-09 113752.png
-ex5/ex5/Screenshot 2026-12-09 113811.png
-ex5/ex5/Screenshot 2026-12-09 113829.png
-ex5/ex5/Screenshot 2026-12-09 114027.png
-~~~
+<img width="1102" height="332" alt="Screenshot 2026-12-09 114027" src="https://github.com/user-attachments/assets/d56d5a85-4827-466d-94ed-66e90d4053d7" />
+<img width="1918" height="910" alt="Screenshot 2026-12-09 113752" src="https://github.com/user-attachments/assets/afa48e6c-6d2a-455d-a291-f59480e149d2" />
+<img width="1920" height="968" alt="Screenshot 2026-12-09 113811" src="https://github.com/user-attachments/assets/cc7db0dc-93f0-48bf-a163-42692bcb6549" />
+<img width="1918" height="967" alt="Screenshot 2026-12-09 113829" src="https://github.com/user-attachments/assets/366b2da4-bfbf-41dc-ac14-0bbc6cb8b6b8" />
+<img width="1919" height="963" alt="Screenshot 2026-12-09 113843" src="https://github.com/user-attachments/assets/ecae7781-1cb3-45bd-92a2-a7076f1cdee9" />
 
 
 
